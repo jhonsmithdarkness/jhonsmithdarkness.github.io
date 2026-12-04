@@ -1,0 +1,43 @@
+{
+  "semana": "2026-11-30",
+  "periodo": "30/11 a 06/12",
+  "atualizado_em": "2026-12-04",
+  "titulo": "Promoções da semana",
+  "itens": [
+    {
+      "id": "cesto-algodao-trancado",
+      "titulo": "Cesto de Algodão Trançado",
+      "desc": "Com alças de couro, para brinquedos e roupas.",
+      "img": "img/promo/cesto-algodao-trancado.webp",
+      "url": "https://meli.la/29CBNcU"
+    },
+    {
+      "id": "kit-6-caixas-tampa-invisivel",
+      "titulo": "Kit 6 Caixas com Tampa Invisível",
+      "desc": "Organizadoras de 2 L, 4,5 L e 17 L, bege.",
+      "img": "img/promo/kit-6-caixas-tampa-invisivel.webp",
+      "url": "https://meli.la/2jbAYYs"
+    },
+    {
+      "id": "sapateira-9-prateleiras-vittak",
+      "titulo": "Sapateira Vittak 9 Prateleiras",
+      "desc": "Organizador de sapatos em TNT, preto.",
+      "img": "img/promo/sapateira-9-prateleiras-vittak.webp",
+      "url": "https://meli.la/17UGrG4"
+    },
+    {
+      "id": "mouse-sem-fio-nixzen-rgb",
+      "titulo": "Mouse Sem Fio Nixzen RGB",
+      "desc": "Recarregável, Bluetooth e LED RGB.",
+      "img": "img/promo/mouse-sem-fio-nixzen-rgb.webp",
+      "url": "https://meli.la/2evn1Hh"
+    },
+    {
+      "id": "mouse-gamer-attack-shark-x11",
+      "titulo": "Mouse Gamer Attack Shark X11",
+      "desc": "22000 DPI, USB e Bluetooth.",
+      "img": "img/promo/mouse-gamer-attack-shark-x11.webp",
+      "url": "https://meli.la/1ssPKyp"
+    }
+  ]
+}
